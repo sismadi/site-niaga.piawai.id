@@ -27,7 +27,6 @@ var appInfo = {
 };
 
 var appModul = {
-   "kartu": {"berkas": "berkas", "teks": "keterangan", "kelompok": "jenis", "kelola": ["admin"]},
   "m_jenisdiskon": {"tb":"jenis_diskon","judul":"Diskon","sub":"Macam-macam diskon. Tarif adalah acuan; rupiah diskon diisi di tab diskon pada faktur atau pembelian","cols":["kode","nama","kelompok","tipe","nilai","status","#n_diskon_jual_jenis","#n_diskon_beli_jenis"]},
   "m_kontak": {"tb":"kontak","judul":"Kontak","sub":"Buku alamat pelanggan, pemasok, karyawan, bank, dan pihak lain; chip memilih kategori. Klik kontak lalu Detail Produk untuk melihat produknya","cols":["kode","nama","kategori","telepon","kota","status","#n_penjualan_kontak","#n_pembelian_kontak","#n_detail_kontak"],"taut":[{"t":"Detail Produk","modul":"m_produkdetail","kolom":"kontak_id"}]},
   "m_kategori": {"tb":"kategori","judul":"Kategori","sub":"Kelompok produk"},
